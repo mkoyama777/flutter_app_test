@@ -1,0 +1,1 @@
+for /d /r %%i in (.git) do rd /s /q "%%i"
